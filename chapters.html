@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LOVEFLIX • Chapters</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="icon/image" href="./images/favicon.png">
+
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+<!-- PROFILE SCREEN -->
+<div id="profileScreen">
+  <div class="profile-icon" id="profileIcon"></div>
+  <div class="profile-name">Bebeh ❤️</div>
+  <div class="profile-sub">Tap to enter our story</div>
+</div>
+
+<!-- APP CONTENT -->
+<div id="appContent">
+
+  <div class="navbar">
+    <div class="left">
+      <div class="logo"><span class="logo-badge"></span>LOVEFLIX</div>
+
+      <div class="nav-links">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="chapters.html">Chapters</a>
+        <a data-nav href="memories.html">Memories</a>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="small-pill">📺 Episodes</div>
+      <button class="switch-btn" id="switchProfileBtn" type="button">Switch Profile</button>
+
+      <button class="hamburger" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a data-nav href="index.html">Home</a>
+    <a data-nav href="chapters.html">Chapters</a>
+    <a data-nav href="memories.html">Memories</a>
+
+    <div class="mobile-actions">
+      <button class="switch-btn" id="switchProfileBtnMobile" type="button">Switch Profile</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <div class="section">
+      <div class="row-head">
+        <h2>Chapters</h2>
+        <div class="hint">Tap a chapter</div>
+      </div>
+
+      <div class="grid">
+        <div class="chapter"
+          data-modal-img="images/ch1.jpg"
+          data-modal-title="Chapter 1"
+          data-modal-heading="Chapter 1 — The Beginning"
+          data-modal-desc="The day it started to feel different—soft, warm, and real.">
+          <div class="thumb" style="background-image:url('images/ch1.jpg')"></div>
+          <div class="body">
+            <div class="title">Chapter 1 — The Beginning</div>
+            <div class="desc">The sweet start. The first spark.</div>
+            <div class="meta">
+              <span class="pill">📅 Date: Add yours</span>
+              <span class="pill">⏱️ 03:12</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter"
+          data-modal-img="images/ch2.jpg"
+          data-modal-title="Chapter 2"
+          data-modal-heading="Chapter 2 — Our Moments"
+          data-modal-desc="Little moments that became our favorite scenes.">
+          <div class="thumb" style="background-image:url('images/ch2.jpg')"></div>
+          <div class="body">
+            <div class="title">Chapter 2 — Our Moments</div>
+            <div class="desc">Laughs, talks, and small surprises.</div>
+            <div class="meta">
+              <span class="pill">📅 Date: Add yours</span>
+              <span class="pill">⏱️ 04:08</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter"
+          data-modal-img="images/ch3.jpg"
+          data-modal-title="Chapter 3"
+          data-modal-heading="Chapter 3 — Adventures"
+          data-modal-desc="When we turned ordinary days into adventures.">
+          <div class="thumb" style="background-image:url('images/ch3.jpg')"></div>
+          <div class="body">
+            <div class="title">Chapter 3 — Adventures</div>
+            <div class="desc">New places, new memories.</div>
+            <div class="meta">
+              <span class="pill">📅 Date: Add yours</span>
+              <span class="pill">⏱️ 05:02</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="panel">
+    <div class="panel-top">
+      <div class="panel-title"><span class="mini-dot"></span><span id="modalTitle">Preview</span></div>
+      <div class="close" id="closeBtn">×</div>
+    </div>
+
+    <div class="modal-content">
+      <img id="modalImg" class="modal-img" src="" alt="Preview image" />
+      <div id="videoWrap" class="video-wrap">
+        <video id="videoPlayer" class="video-player" controls playsinline>
+          <source id="videoSource" src="" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="side">
+        <h3 id="modalHeading">Preview</h3>
+        <p id="modalDesc">A moment worth replaying—again and again.</p>
+        <div class="meta">
+          <span>❤️ Romance</span><span>✨ Memories</span><span>∞ Forever</span>
+        </div>
+      </div>
+
+      <button id="backBtn" class="back-btn" type="button">⬅ Go Back</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

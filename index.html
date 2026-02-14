@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LOVEFLIX • Home</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="icon/image" href="./images/favicon.png">
+
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+<!-- PROFILE SCREEN -->
+<div id="profileScreen">
+  <div class="profile-icon" id="profileIcon"></div>
+  <div class="profile-name">Bebeh ❤️</div>
+  <div class="profile-sub">Tap to enter our story</div>
+</div>
+
+<!-- APP CONTENT -->
+<div id="appContent">
+
+  <div class="navbar">
+    <div class="left">
+      <div class="logo"><span class="logo-badge"></span>LOVEFLIX</div>
+
+      <!-- Desktop links -->
+      <div class="nav-links">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="chapters.html">Chapters</a>
+        <a data-nav href="memories.html">Memories</a>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="small-pill">❤️ Always Streaming</div>
+      <button class="switch-btn" id="switchProfileBtn" type="button">Switch Profile</button>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-nav" id="mobileNav">
+    <a data-nav href="index.html">Home</a>
+    <a data-nav href="chapters.html">Chapters</a>
+    <a data-nav href="memories.html">Memories</a>
+
+    <div class="mobile-actions">
+      <button class="switch-btn" id="switchProfileBtnMobile" type="button">Switch Profile</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <section class="hero">
+      <div class="tag"><span class="dot"></span> Season 1 • Forever</div>
+      <h1>The Art of Us</h1>
+      <p>A love story told through moments, memories, and adventures — streamed forever in our hearts.</p>
+
+      <div class="buttons">
+        <button class="btn btn-primary" id="playBtn" type="button">▶ Play</button>
+        <button class="btn btn-ghost" id="infoBtn" type="button">More Info</button>
+      </div>
+    </section>
+
+    <div class="section">
+      <div class="row-head">
+        <h2>Today's Top Picks</h2>
+        <div class="hint">Swipe →</div>
+      </div>
+
+      <div class="cards">
+        <div class="card" style="background-image:url('images/ch1.jpg')"
+          data-modal-img="images/ch1.jpg"
+          data-modal-title="Chapter 1"
+          data-modal-desc="A sweet beginning—where it all started.">
+          <div class="badge">Chapter 1</div>
+        </div>
+
+        <div class="card" style="background-image:url('images/ch2.jpg')"
+          data-modal-img="images/ch2.jpg"
+          data-modal-title="Chapter 2"
+          data-modal-desc="Our favorite moments—captured like a movie.">
+          <div class="badge">Chapter 2</div>
+        </div>
+
+        <div class="card" style="background-image:url('images/ch3.jpg')"
+          data-modal-img="images/ch3.jpg"
+          data-modal-title="Chapter 3"
+          data-modal-desc="Adventures, laughs, and memories we keep.">
+          <div class="badge">Chapter 3</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="panel">
+    <div class="panel-top">
+      <div class="panel-title"><span class="mini-dot"></span><span id="modalTitle">Preview</span></div>
+      <div class="close" id="closeBtn">×</div>
+    </div>
+
+    <div class="modal-content">
+      <img id="modalImg" class="modal-img" src="" alt="Preview image" />
+
+      <div id="videoWrap" class="video-wrap">
+        <video id="videoPlayer" class="video-player" controls playsinline>
+          <source id="videoSource" src="" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="side">
+        <h3 id="modalHeading">Preview</h3>
+        <p id="modalDesc">A moment worth replaying—again and again.</p>
+        <div class="meta">
+          <span>❤️ Romance</span><span>✨ Memories</span><span>∞ Forever</span>
+        </div>
+      </div>
+
+      <button id="backBtn" class="back-btn" type="button">⬅ Go Back</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

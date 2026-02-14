@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LOVEFLIX • Memories</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="icon/image" href="./images/favicon.png">
+
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+<!-- PROFILE SCREEN -->
+<div id="profileScreen">
+  <div class="profile-icon" id="profileIcon"></div>
+  <div class="profile-name">Bebeh ❤️</div>
+  <div class="profile-sub">Tap to enter our story</div>
+</div>
+
+<!-- APP CONTENT -->
+<div id="appContent">
+
+  <div class="navbar">
+    <div class="left">
+      <div class="logo"><span class="logo-badge"></span>LOVEFLIX</div>
+
+      <div class="nav-links">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="chapters.html">Chapters</a>
+        <a data-nav href="memories.html">Memories</a>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="small-pill">📸 Gallery</div>
+      <button class="switch-btn" id="switchProfileBtn" type="button">Switch Profile</button>
+
+      <button class="hamburger" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a data-nav href="index.html">Home</a>
+    <a data-nav href="chapters.html">Chapters</a>
+    <a data-nav href="memories.html">Memories</a>
+
+    <div class="mobile-actions">
+      <button class="switch-btn" id="switchProfileBtnMobile" type="button">Switch Profile</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <div class="section">
+      <div class="toolbar">
+        <h2>Memories</h2>
+        <select id="memFilter" aria-label="Filter memories">
+          <option value="all">All</option>
+          <option value="dates">Dates</option>
+          <option value="travel">Travel</option>
+          <option value="random">Random</option>
+        </select>
+      </div>
+
+      <div class="mem-grid">
+        <div class="mem" data-tag="dates" data-modal-img="images/mem1.jpg">
+          <img src="images/mem1.jpg" alt="Memory 1">
+        </div>
+        <div class="mem" data-tag="travel" data-modal-img="images/mem2.jpg">
+          <img src="images/mem2.jpg" alt="Memory 2">
+        </div>
+        <div class="mem" data-tag="random" data-modal-img="images/mem3.jpg">
+          <img src="images/mem3.jpg" alt="Memory 3">
+        </div>
+        <div class="mem" data-tag="dates" data-modal-img="images/mem4.jpg">
+          <img src="images/mem4.jpg" alt="Memory 4">
+        </div>
+        <div class="mem" data-tag="travel" data-modal-img="images/mem5.jpg">
+          <img src="images/mem5.jpg" alt="Memory 5">
+        </div>
+        <div class="mem" data-tag="random" data-modal-img="images/mem6.jpg">
+          <img src="images/mem6.jpg" alt="Memory 6">
+        </div>
+      </div>
+    </div>
+  </main>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="panel">
+    <div class="panel-top">
+      <div class="panel-title"><span class="mini-dot"></span><span id="modalTitle">Preview</span></div>
+      <div class="close" id="closeBtn">×</div>
+    </div>
+
+    <div class="modal-content">
+      <img id="modalImg" class="modal-img" src="" alt="Preview image" />
+      <div id="videoWrap" class="video-wrap">
+        <video id="videoPlayer" class="video-player" controls playsinline>
+          <source id="videoSource" src="" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="side">
+        <h3 id="modalHeading">Preview</h3>
+        <p id="modalDesc">A moment worth replaying—again and again.</p>
+        <div class="meta">
+          <span>❤️ Romance</span><span>✨ Memories</span><span>∞ Forever</span>
+        </div>
+      </div>
+
+      <button id="backBtn" class="back-btn" type="button">⬅ Go Back</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
